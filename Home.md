@@ -1,4 +1,11 @@
 # SmartBeans Backend Wiki
 
-- [[Routes|Routes]]
+## Routes
+
+- [[Route overview|Routes]]
+- Route documentation
+  - [[`auth` routes|auth-Routes]]
+
+## Database
+
 - [[Database documentation|Database]]
