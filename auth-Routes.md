@@ -1,8 +1,6 @@
-## Routes
+## `/auth`-Routes
 
-### `/auth`
-
-#### POST `/login/lti`
+### POST `/login/lti`
 
 This route should be called by Stud.IP. It accepts the LTI data, verifies it and redirects to the URL specified in the settings file.
 
@@ -22,7 +20,7 @@ Redirect to <auth.lti.redirect@Settings.toml>#<session token>
 - 401: LTI validation failed
 - 403: LTI is disabled for this user
 
-#### POST `/login/password`
+### POST `/login/password`
 
 Password login.
 
@@ -49,7 +47,7 @@ Password login.
 - 403: No password set for this user
 - 404: Non-existing user or course
 
-#### POST `/login/debug/<username>/<course>`
+### POST `/login/debug/<username>/<course>`
 
 Debug login. Requires `auth.debug_route_enabled = true` and header `Authorization: Bearer <auth.debug_key@Settings.toml>`.
 
@@ -70,7 +68,7 @@ Debug login. Requires `auth.debug_route_enabled = true` and header `Authorizatio
 - 403: `auth.debug_route_enabled = false`
 - 404: Non-existing user or course
 
-#### DELETE `/logout/<token>`
+### DELETE `/logout/<token>`
 
 Deletes the token from the database. Returns 200, regardless whether the token existed or not.
 
@@ -79,10 +77,10 @@ Deletes the token from the database. Returns 200, regardless whether the token e
 -
 ```
 
-#### POST `/apiToken/<tokenName>`
-#### GET `/apiToken`
-#### DELETE `/apiToken/<tokenName>`
+### POST `/apiToken/<tokenName>`
+### GET `/apiToken`
+### DELETE `/apiToken/<tokenName>`
 
-#### POST `/register`
-#### POST `/ltiStatus[?value=(true|false)]` ***TODO*** (evtl. PUT)
-#### POST `/password` ***TODO*** (evtl. PUT)
+### POST `/register`
+### POST `/ltiStatus[?value=(true|false)]` ***TODO*** (evtl. PUT)
+### POST `/password` ***TODO*** (evtl. PUT)
