@@ -82,5 +82,5 @@ Deletes the token from the database. Returns 200, regardless whether the token e
 ### DELETE `/apiToken/<tokenName>`
 
 ### POST `/register`
-### PUT `/ltiStatus[?value=(true|false)]`
+### PUT `/ltiStatus
 ### PUT `/password`
