@@ -1,4 +1,4 @@
 # SmartBeans Backend Wiki
 
-- [[Route documentation|Routes]]
+- [[Routes|Routes]]
 - [[Database documentation|Database]]
