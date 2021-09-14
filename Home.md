@@ -4,7 +4,9 @@
 
 - [[Route overview|Routes]]
 - Route documentation
-  - [[`auth` routes|auth-Routes]]
+  - [[auth routes|auth-Routes]]
+  - [[user routes|user-Routes]]
+  - [[course routes|course-Routes]]
 
 ## Database
 
