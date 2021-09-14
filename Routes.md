@@ -20,3 +20,31 @@
 - POST `/auth/register`
 - PUT `/auth/ltiStatus` ***TODO***
 - PUT `/auth/password` ***TODO***
+
+### `/user` routes
+
+#### General data
+
+- GET `/user/meta` ***TODO***
+- PUT `/user/displayName` ***TODO***
+
+#### Character
+
+- GET `/user/character` ***TODO***
+- PATCH `/user/character` ***TODO***
+
+### `/courses` routes
+
+#### Tasks
+
+- GET `/courses/<courseid>/tasks` ***TODO***
+- GET `/courses/<courseid>/tasks/<taskid>` ***TODO***
+
+#### Submissions
+
+- GET `/courses/<courseid>/tasks/<taskid>/submissions` ***TODO***
+- POST `/courses/<courseid>/tasks/<taskid>/submissions` ***TODO***
+
+#### Other
+
+- GET `/courses/<courseid>/achievements` ***TODO***
