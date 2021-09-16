@@ -6,7 +6,7 @@
 - Route documentation
   - [[auth routes|auth-Routes]]
   - [[user routes|user-Routes]]
-  - [[course routes|course-Routes]]
+  - [[courses routes|courses-Routes]]
 
 ## Database
 
