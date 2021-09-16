@@ -37,15 +37,15 @@
 
 #### Tasks
 
-- GET `/courses/<courseid>/tasks`
-- GET `/courses/<courseid>/tasks/<taskid>`
-- GET `/courses/<courseid>/progress` ***TODO***
+- GET `/courses/<course>/tasks`
+- GET `/courses/<course>/tasks/<taskid>`
+- GET `/courses/<course>/progress` ***TODO***
 
 #### Submissions
 
-- GET `/courses/<courseid>/tasks/<taskid>/submissions` ***TODO***
-- POST `/courses/<courseid>/tasks/<taskid>/submissions` ***TODO***
+- GET `/courses/<course>/tasks/<taskid>/submissions` ***TODO***
+- POST `/courses/<course>/tasks/<taskid>/submissions` ***TODO***
 
 #### Other
 
-- GET `/courses/<courseid>/achievements` ***TODO***
+- GET `/courses/<course>/achievements` ***TODO***
