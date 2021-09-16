@@ -5,19 +5,19 @@
 #### Login/Logout
 
 - [POST `/auth/login/lti`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/auth-Routes#post-authloginlti)
-- POST `/auth/login/password`
-- POST `/auth/login/debug/<username>/<course>`
-- DELETE `/auth/logout/<token>`
+- [POST `/auth/login/password`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/auth-Routes#post-authloginpassword)
+- [POST `/auth/login/debug/<username>/<course>`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/auth-Routes#post-authlogindebugusernamecourse)
+- [DELETE `/auth/logout/<token>`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/auth-Routes#delete-authlogouttoken)
 
 #### Permanent API tokens
 
-- POST `/auth/apiToken/<tokenName>`
-- GET `/auth/apiToken`
-- DELETE `/auth/apiToken/<tokenName>`
+- [POST `/auth/apiToken/<tokenName>`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/auth-Routes#post-authapitokentokenname)
+- [GET `/auth/apiToken`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/auth-Routes#get-authapitoken)
+- [DELETE `/auth/apiToken/<tokenName>`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/auth-Routes#delete-authapitokentokenname)
 
 #### Other authentication routes
 
-- POST `/auth/register`
+- [POST `/auth/register`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/auth-Routes#post-authregister)
 - PUT `/auth/ltiStatus` ***TODO***
 - PUT `/auth/password` ***TODO***
 
