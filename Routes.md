@@ -4,7 +4,7 @@
 
 #### Login/Logout
 
-- POST `/auth/login/lti`
+- [POST `/auth/login/lti`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/auth-Routes#post-authloginlti)
 - POST `/auth/login/password`
 - POST `/auth/login/debug/<username>/<course>`
 - DELETE `/auth/logout/<token>`
