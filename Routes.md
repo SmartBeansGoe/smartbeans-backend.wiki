@@ -37,8 +37,8 @@
 
 #### Tasks
 
-- GET `/courses/<courseid>/tasks` ***TODO***
-- GET `/courses/<courseid>/tasks/<taskid>` ***TODO***
+- GET `/courses/<courseid>/tasks`
+- GET `/courses/<courseid>/tasks/<taskid>`
 - GET `/courses/<courseid>/progress` ***TODO***
 
 #### Submissions
