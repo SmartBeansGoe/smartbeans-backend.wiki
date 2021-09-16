@@ -37,8 +37,8 @@
 
 #### Tasks
 
-- GET `/courses/<course>/tasks`
-- GET `/courses/<course>/tasks/<taskid>`
+- [GET `/courses/<course>/tasks`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/courses-Routes#get-coursescoursetasks)
+- [GET `/courses/<course>/tasks/<taskid>`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/courses-Routes#get-coursescoursetaskstaskid)
 - GET `/courses/<course>/progress` ***TODO***
 
 #### Submissions
