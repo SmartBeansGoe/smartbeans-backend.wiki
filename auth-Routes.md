@@ -147,7 +147,7 @@ Register a new user. Requires header `Authorization: Bearer <any auth.password.r
 
 ### PUT `/auth/ltiEnabled
 
-Changes the LTI status of the user. Requires header `Authorization: Bearer <any auth.password.registration_keys>`. Returns 200 on Success.
+Changes the LTI status of the user. Requires header `Authorization: Bearer <valid (session) token>`. Returns 200 on Success.
 
 ***Input***
 ```
