@@ -145,30 +145,42 @@ Register a new user. Requires header `Authorization: Bearer <any auth.password.r
 - 403: Username already exists
 
 
-### PUT `/auth/ltiStatus
+### PUT `/auth/ltiEnabled
+
+Changes the LTI status of the user. Requires header `Authorization: Bearer <any auth.password.registration_keys>`. Returns 200 on Success.
 
 ***Input***
 ```
-
+{
+  "ltiEnabled": <bool>
+}
 ```
 
 ***Output***
 ```
-
+-
 ```
 
 ***Errors***
+- 400: Invalid header or body format
+- 401: Invalid token
 
 ### PUT `/auth/password`
 
+Changes the password of the user. Requires header `Authorization: Bearer <valid (session) token>`. Returns 200 on Success.
+
 ***Input***
 ```
-
+{
+  "newPassword": <String>
+}
 ```
 
 ***Output***
 ```
-
+-
 ```
 
 ***Errors***
+- 400: Invalid header or body format
+- 401: Invalid token
