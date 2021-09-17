@@ -18,8 +18,8 @@
 #### Other authentication routes
 
 - [POST `/auth/register`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/auth-Routes#post-authregister)
-- PUT `/auth/ltiStatus` ***TODO***
-- PUT `/auth/password` ***TODO***
+- [PUT `/auth/ltiEnabled`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/auth-Routes#put-authltienabled)
+- [PUT `/auth/password`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/auth-Routes#put-authpassword)
 
 ### `/user` routes
 
