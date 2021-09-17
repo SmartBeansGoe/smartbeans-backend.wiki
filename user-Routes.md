@@ -1,5 +1,47 @@
 ## `/courses`-Routes
 
+### GET `/user/meta`
+
+Returns various metadata for the user. Requires header `Authorization: Bearer <valid (session) token>`.
+
+***Output***
+```
+{
+  "displayName": <String>,
+  "passwordSet": <Bool>,
+  "ltiEnabled": <Bool>,
+  "activeCourse": {
+    "name": <String>,
+    "title": <String>
+  }
+}
+```
+
+***Errors***
+- 400: Invalid header format
+- 401: Invalid token
+
+### PUT `/user/displayName`
+
+Changes the displayed name of the user (see metadata). Requires header `Authorization: Bearer <valid (session) token>`. Returns 200 on success.
+
+***Input***
+```
+{
+  "displayName": <String>
+}
+```
+
+***Output***
+```
+-
+```
+
+***Errors***
+- 400: Invalid header or body format
+- 401: Invalid token
+
+
 ### GET `/user/character`
 
 Returns character data for the user. Requires header `Authorization: Bearer <valid (session) token>`.
