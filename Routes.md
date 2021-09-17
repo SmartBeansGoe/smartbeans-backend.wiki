@@ -30,8 +30,8 @@
 
 #### Character
 
-- GET `/user/character` ***TODO***
-- PATCH `/user/character` ***TODO***
+- [GET `/user/character`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/user-Routes#get-usercharacter)
+- [PATCH `/user/character`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/user-Routes#patch-usercharacter)
 
 ### `/courses` routes
 
