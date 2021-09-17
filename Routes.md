@@ -25,8 +25,8 @@
 
 #### General data
 
-- GET `/user/meta` ***TODO***
-- PUT `/user/displayName` ***TODO***
+- [GET `/user/meta`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/user-Routes#get-usermeta)
+- [PUT `/user/displayName`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/user-Routes#put-userdisplayname)
 
 #### Character
 
