@@ -7,6 +7,7 @@ Returns various metadata for the user. Requires header `Authorization: Bearer <v
 ***Output***
 ```
 {
+  "username": <String>
   "displayName": <String>,
   "passwordSet": <Bool>,
   "ltiEnabled": <Bool>,
