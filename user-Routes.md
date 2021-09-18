@@ -1,4 +1,4 @@
-## `/courses`-Routes
+## `/user`-Routes
 
 ### GET `/user/meta`
 
