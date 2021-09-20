@@ -145,7 +145,7 @@ Register a new user. Requires header `Authorization: Bearer <any auth.password.r
 - 403: Username already exists
 
 
-### PUT `/auth/ltiEnabled
+### PUT `/auth/ltiEnabled`
 
 Changes the LTI status of the user. Requires header `Authorization: Bearer <valid (session) token>`. Returns 200 on Success.
 
