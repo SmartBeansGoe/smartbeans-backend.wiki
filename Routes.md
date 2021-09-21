@@ -45,7 +45,9 @@
 
 #### Submissions
 
+- GET `/courses/all/tasks/<taskid>/submissions` ***TODO***
 - GET `/courses/<course>/tasks/<taskid>/submissions` ***TODO***
+- GET `/courses/<course>/tasks/<taskid>/submissions/<submissionid>` ***TODO***
 - POST `/courses/<course>/tasks/<taskid>/submissions` ***TODO***
 
 #### Other
