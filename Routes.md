@@ -51,3 +51,7 @@
 #### Other
 
 - GET `/courses/<course>/achievements` ***TODO***
+
+### Other routes
+
+- [POST `/task`]()
