@@ -1,5 +1,21 @@
 ## `/courses`-Routes
 
+### GET `/courses/<course>/meta`
+
+***Output***
+```
+{
+  "name": <String>,
+  "title": <String>,
+  "config": {
+    ...
+  }
+}
+```
+
+***Errors***
+- 404: Invalid course
+
 ### GET `/courses/<course>/tasks`
 
 Returns a list of all tasks for the given course.
