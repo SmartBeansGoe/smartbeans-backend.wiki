@@ -35,6 +35,8 @@
 
 ### `/courses` routes
 
+- [GET `/courses/<course>/meta`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/courses-Routes#get-coursescoursemeta)
+
 #### Tasks
 
 - [GET `/courses/<course>/tasks`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/courses-Routes#get-coursescoursetasks)
