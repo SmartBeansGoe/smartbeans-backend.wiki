@@ -11,10 +11,7 @@ Returns various metadata for the user. Requires header `Authorization: Bearer <v
   "displayName": <String>,
   "passwordSet": <Bool>,
   "ltiEnabled": <Bool>,
-  "activeCourse": {
-    "name": <String>,
-    "title": <String>
-  }
+  "activeCourse": <String>
 }
 ```
 
