@@ -36,12 +36,12 @@
 ### `/courses` routes
 
 - [GET `/courses/<course>/meta`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/courses-Routes#get-coursescoursemeta)
+- GET `/courses/<course>/progress` ***TODO***
 
 #### Tasks
 
 - [GET `/courses/<course>/tasks`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/courses-Routes#get-coursescoursetasks)
 - [GET `/courses/<course>/tasks/<taskid>`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/courses-Routes#get-coursescoursetaskstaskid)
-- GET `/courses/<course>/progress` ***TODO***
 
 #### Submissions
 
