@@ -54,4 +54,4 @@
 
 ### Other routes
 
-- [POST `/task`]()
+- [POST `/task`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/Other-routes#post-task)
