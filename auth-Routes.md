@@ -47,7 +47,7 @@ Password login.
 
 ### POST `/auth/login/debug/<username>/<course>`
 
-Debug login. Requires `auth.debug_route_enabled = true` and header `Authorization: Bearer <auth.debug_key@Settings.toml>`.
+Debug login. Requires header `Authorization: Bearer <auth.admin_key@Settings.toml>`.
 
 ***Input***
 ```
@@ -61,8 +61,8 @@ Debug login. Requires `auth.debug_route_enabled = true` and header `Authorizatio
 
 ***Errors***
 - 400: Wrong header format
-- 401: Wrong debug key
-- 403: `auth.debug_route_enabled = false`
+- 401: Wrong key
+- 403: No key set in Settings.toml
 - 404: Non-existing user or course
 
 ### DELETE `/auth/logout/<token>`
