@@ -48,7 +48,7 @@
 - [GET `/courses/<course>/tasks/all/submissions`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/courses-Routes#get-coursescoursetasksallsubmissions)
 - [GET `/courses/<course>/tasks/<taskid>/submissions`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/courses-Routes#get-coursescoursetaskstaskidsubmissions)
 - [GET `/courses/<course>/tasks/<taskid>/submissions/<submissionid>`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/courses-Routes#get-coursescoursetaskstaskidsubmissionssubmissionid)
-- POST `/courses/<course>/tasks/<taskid>/submissions` ***TODO***
+- [POST `/courses/<course>/tasks/<taskid>/submissions`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/courses-Routes#post-coursescoursetaskstaskidsubmissions)
 
 #### Other
 
