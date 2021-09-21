@@ -176,3 +176,24 @@ Returns a specific submission for the user in this course. Requires header `Auth
 - 401: Invalid token
 - 403: Course does not correspond with session course
 - 404: Submission not found
+
+### POST `/courses/<course>/tasks/<taskid>/submissions`
+
+Submits a solution to the sandbox. Returns 200 on success. Requires header `Authorization: Bearer <valid (session) token>`.
+
+***Input***
+```
+{
+  "submission": <String>
+}
+```
+
+***Output***
+```
+-
+```
+
+***Errors***
+- 400: Invalid header or body format
+- 401: Invalid token
+- 403: Course does not correspond with session course
