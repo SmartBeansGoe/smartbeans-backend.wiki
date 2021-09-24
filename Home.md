@@ -1,5 +1,8 @@
 # SmartBeans Backend Wiki
 
+- [[Settings.toml documentation|Settings]
+- [[Database documentation|Database]]
+
 ## Routes
 
 - [[Route overview|Routes]]
@@ -8,7 +11,3 @@
   - [[user routes|user-Routes]]
   - [[courses routes|courses-Routes]]
   - [[other routes|Other-Routes]]
-
-## Database
-
-- [[Database documentation|Database]]
