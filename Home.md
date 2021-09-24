@@ -1,6 +1,6 @@
 # SmartBeans Backend Wiki
 
-- [[Settings.toml documentation|Settings]
+- [[Settings.toml documentation|Settings]]
 - [[Database documentation|Database]]
 
 ## Routes
