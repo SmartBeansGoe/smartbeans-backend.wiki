@@ -56,4 +56,5 @@
 
 ### Other routes
 
+- [GET `/info`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/Other-routes#get-info)
 - [POST `/task`](https://github.com/SmartBeansGoe/smartbeans-backend/wiki/Other-routes#post-task)
