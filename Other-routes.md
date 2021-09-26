@@ -1,5 +1,15 @@
 ## Other Routes
 
+### GET `/info`
+
+***Output***
+```
+{
+  "version": <String>,
+  "hash": <String>
+}
+```
+
 ### POST `/task`
 
 Adds a task to the database. Requires header `Authorization: Bearer <auth.admin_key@Settings.toml>`.
